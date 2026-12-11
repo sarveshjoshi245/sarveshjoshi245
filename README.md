@@ -58,18 +58,8 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 | **Stack** | Python, FastAPI, SQLAlchemy, SQLite (PostgreSQL via one config change), scikit-learn, OR-Tools CP-SAT scheduler, dependency-free JavaScript front end |
 | **My role** | Scoped the problem against the existing MAITRI 2.0 portal and built the prototype. <!-- FILL: confirm, and add which engines or modules you wrote --> |
 
-### 2. Assay
-**Red-teaming payment-fraud defences** · Mastercard Innovation Challenge 2026 · [Repository](https://github.com/Aditya-Patil27/team_name) · [Live demo](https://adversarial-payments.vercel.app)
 
-| | |
-|:--|:--|
-| **Problem** | Fraud models are often tested with perturbations a real attacker could never make. |
-| **Solution** | Constraint-aware evasion attacks against an XGBoost fraud detector, plus indirect prompt-injection tests against agentic payment workflows, compared on one scorecard of attack success versus defence cost. |
-| **Approach** | Reproducible, with provenance and stated limits. The repo reports that attack success does not fall under retraining, and frames attacker cost as the honest headline. |
-| **Stack** | Python 3.12, XGBoost, Prefect, TypeScript dashboard on Vercel, Groq and NVIDIA NIM for the agentic tests |
-| **My role** | Comms and compliance lead on a team of five: owned the documentation, deck, demo video, written walkthrough and submission. |
-
-### 3. Gatekeeper
+### 2. Gatekeeper
 **Multi-tenant API management platform** · Personal project · <!-- FILL: [Repository](URL) -->
 
 | | |
@@ -78,7 +68,7 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 | **Stack** | Java, Spring Boot, Spring Security, JWT, JDBC, Kafka |
 | **My role** | Developed the APIs, authentication, version history, audit logging and Kafka integration. |
 
-### 4. MultiShield
+### 3. MultiShield
 **Zero Trust security for digital banking** · Winner, InC 2026 · [Repository](https://github.com/smit-27/multi_shield_og)
 
 | | |
@@ -88,7 +78,7 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 | **Stack** | React and Vite, Node.js and Express, Python FastAPI with scikit-learn (Random Forest), Keycloak, Solidity and Ethers.js on Ethereum Sepolia, Docker |
 | **My role** | Backend and security engineering: REST APIs, JWT-based authentication and audit logging, the same areas I built in Gatekeeper. <!-- FILL: draft based on your resume. Edit it to what you actually built --> |
 
-### 5. CommitPool
+### 4. CommitPool
 **On-chain commitment pools** · Winner, Monad Blitz Pune V3 · [Repository](https://github.com/atharva-glitch10/commit-pool)
 
 | | |
@@ -97,13 +87,24 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 | **Stack** | Solidity 0.8, Foundry (18 tests including fuzzing), React 19, Vite, TypeScript, wagmi and viem, serverless oracle on Vercel |
 | **My role** | Backend and contract logic: settlement and claim flows, and signature-based check-in verification. <!-- FILL: draft based on your resume. Edit it to what you actually built --> |
 
-### 6. Semantic Movie Recommender
+### 5. Semantic Movie Recommender
 **Search movies by plot or theme** · Personal project
 
 | | |
 |:--|:--|
 | **Solution** | Converts movie descriptions into text embeddings stored in a vector database. Natural-language queries are embedded and ranked by cosine similarity, returning the three closest matches. |
 | **Stack** | Text embeddings, vector database, cosine similarity <!-- FILL: add the language, embedding model and vector DB you used --> |
+
+### 6. Assay
+**Red-teaming payment-fraud defences** · Mastercard Innovation Challenge 2026 · [Repository](https://github.com/Aditya-Patil27/team_name) · [Live demo](https://adversarial-payments.vercel.app)
+
+| | |
+|:--|:--|
+| **Problem** | Fraud models are often tested with perturbations a real attacker could never make. |
+| **Solution** | Constraint-aware evasion attacks against an XGBoost fraud detector, plus indirect prompt-injection tests against agentic payment workflows, compared on one scorecard of attack success versus defence cost. |
+| **Approach** | Reproducible, with provenance and stated limits. The repo reports that attack success does not fall under retraining, and frames attacker cost as the honest headline. |
+| **Stack** | Python 3.12, XGBoost, Prefect, TypeScript dashboard on Vercel, Groq and NVIDIA NIM for the agentic tests |
+| **My role** | Comms and compliance lead on a team of five: owned the documentation, deck, demo video, written walkthrough and submission. |
 
 ---
 
