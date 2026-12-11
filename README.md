@@ -48,7 +48,7 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 ## Projects
 
 ### 1. Sugam Setu
-**One shared identity for Maharashtra's industrial approvals** · Smart India Hackathon 2026 · [Repository](https://github.com/sarveshjoshi245/sugam-setu--3-)
+**One shared identity for Maharashtra's industrial approvals** · Smart India Hackathon 2026 · [Repository](https://github.com/sarveshjoshi245/sugam-setu--3-) · [Live demo](https://sugam-setu-3.onrender.com)
 
 | | |
 |:--|:--|
@@ -79,7 +79,7 @@ Strongest in **Java and Spring Boot**, data-heavy backends, and security-minded 
 | **My role** | Backend and security engineering: REST APIs, JWT-based authentication and audit logging, the same areas I built in Gatekeeper. <!-- FILL: draft based on your resume. Edit it to what you actually built --> |
 
 ### 4. CommitPool
-**On-chain commitment pools** · Winner, Monad Blitz Pune V3 · [Repository](https://github.com/atharva-glitch10/commit-pool)
+**On-chain commitment pools** · Winner, Monad Blitz Pune V3 · [Repository](https://github.com/atharva-glitch10/commit-pool)· [Live demo](https://commit-pool-wutn.vercel.app)
 
 | | |
 |:--|:--|
